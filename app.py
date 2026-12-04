@@ -28,7 +28,7 @@ if not mongo_uri:
     mongo_uri = "mongodb://127.0.0.1:27017/"
 
 cliente = MongoClient(mongo_uri, serverSelectionTimeoutMS=10000)
-base_datos = cliente["dreamy_coffe"]
+base_datos = cliente["dreamy_coffe_mejoras"]
 alumnos = base_datos["productos"]
 pedidos = base_datos["pedidos"]
 reservaciones = base_datos["reservaciones"]
